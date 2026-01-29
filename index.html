@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>valid html form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/images.jfif" type="image/x-icon">
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Регистрация</legend>
+                        <div class="field">
+            <label for="text">Введите user</label>
+            <input type="text" name="text" id="text" required min="5" max="15" placeholder="Введите user">
+            </div>
+            <div class="field">
+            <label for="ema">Введите почту</label>
+            <input type="email" name="ema" id="ema" required placeholder="example@mail.com">
+            </div>
+            <div class="field">
+                <label for="tel">номер телефона</label>
+                <input type="tel" placeholder="+375 (12) 345-67-89" required id="tel" pattern="^\+375\s\((?:17|25|29|33|44)\)\s\d{3}-\d{2}-\d{2}$">
+            </div>
+            <div class="field">
+                <label for="pass">Пароль</label>
+                <input type="password" name="pass" id="pass" required placeholder="">
+            </div>
+            <div class="field">
+                <label for="agree">
+                    <input type="checkbox" name="agree" id="agree" required>Согласен</label>
+            </div>
+                <button>Отправить</button>
+        </fieldset>
+    </form>
+</body>
+</html>
+
+<!-- user
+email
+number
+password
+agree
+enter -->
